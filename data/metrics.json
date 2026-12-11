@@ -1,0 +1,30 @@
+{
+  "split_counts": {
+    "train": 160,
+    "validation": 48,
+    "test": 32
+  },
+  "thresholds": {
+    "react": 0.3,
+    "responsive": 0.5,
+    "rest_api": 0.4,
+    "dashboard": 0.5
+  },
+  "vocabulary_size": 442,
+  "results": [
+    {
+      "method": "TF-IDF multilabel",
+      "micro_f1": 0.9421487603305785,
+      "macro_f1": 0.9299999999999999,
+      "subset_accuracy": 0.78125,
+      "hamming_loss": 0.0546875
+    },
+    {
+      "method": "Training prevalence",
+      "micro_f1": 0.6666666666666666,
+      "macro_f1": 0.6666666666666666,
+      "subset_accuracy": 0.0625,
+      "hamming_loss": 0.5
+    }
+  ]
+}
